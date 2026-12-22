@@ -3281,7 +3281,7 @@
  },
  {
   "Nombre": "Gustavus Henry March-Phillipps",
-  "Biografía breve / contexto": "Mayor británico, fundador de la Small Scale Raiding Force (n.º 62 Commando) y jefe de la Operación Postmaster: la noche del 14 al 15/01/1942 abordó con sus hombres el Duchessa d'Aosta en el puerto de Santa Isabel y sacó los tres buques del Eje. Recibió la DSO. Murió en la Operación Aquatint (Normandía, 12/09/1942). Se le considera uno de los modelos del James Bond de Ian Fleming.",
+  "Biografía breve / contexto": "Mayor británico, fundador de la Small Scale Raiding Force (n.º 62 Commando) y jefe de la Operación Postmaster: la noche del 14 al 15/01/1942 abordó el Duchessa d'Aosta en Santa Isabel y sacó los tres buques del Eje. DSO. Murió en la Operación Aquatint (Normandía, 12/09/1942). Ian Fleming, implicado en la operación desde la Inteligencia Naval, lo habría tomado como uno de los modelos de James Bond.",
   "Fuente(s)": "Wikipedia (en), «Operation Postmaster» (a partir de Ralph Binney, Secret War Heroes, y Richards & Foot); War History, «Operation Postmaster» (warhistory.org); The National Archives (Kew), SOE, Personnel Files, HS 9/1183/2; The National Archives (Kew), PREM 3/405/3, «Postmaster operation (Fernando Po)» (01/1942); HS 3/90, «Operation POSTMASTER: crew of SS Duchessa d'Aosta» (1942-1944); HS 3/77, «Final report on Fernando Po and Spanish Guinea» (1942-1943); Colectivo Biafra, blog Calle 19 de Septiembre, «El Taiwán ibérico (III)» (2022-01-24) y «Ministerio de la Guerra Sucia» (2024-08-16); Brian Lett, Ian Fleming and SOE's Operation Postmaster: The Top Secret Story Behind 007 (2012)",
   "Cruce CCEP (AGMG.6, Comisión Central Examen Penas)": "—",
   "Pena capital": null,
@@ -3358,6 +3358,14 @@
   "Cruce CCEP (AGMG.6, Comisión Central Examen Penas)": "",
   "Pena capital": null,
   "Enlaces de consulta": "Horatius Eyaba y el Daily Times (1958-1959): https://www.opensourceguinea.org/2014/03/horatius-eyaba-daily-times-aga-8108221.html"
+ },
+ {
+  "Nombre": "Ian Lancaster Fleming",
+  "Biografía breve / contexto": "Oficial británico de la División de Inteligencia Naval (1908-1964), ayudante del almirante John Godfrey, implicado desde Londres en la Operación Postmaster contra los buques del Eje en el puerto de Santa Isabel (14-15/01/1942). La operación y sus protagonistas, en especial Gus March-Phillipps, figuran entre las inspiraciones del James Bond que creó en 1953 con Casino Royale.",
+  "Fuente(s)": "Brian Lett, Ian Fleming and SOE's Operation Postmaster: The Top Secret Story Behind 007 (2012); Wikipedia (en), «Operation Postmaster»; Colectivo Biafra, blog Calle 19 de Septiembre, «El Taiwán ibérico (III)» (2022-01-24), «El primer vuelo» (2023-06) y «Ministerio de la Guerra Sucia» (2024-08-16)",
+  "Cruce CCEP (AGMG.6, Comisión Central Examen Penas)": "—",
+  "Pena capital": null,
+  "Enlaces de consulta": "Operation Postmaster (Wikipedia): https://en.wikipedia.org/wiki/Operation_Postmaster\nEl Taiwán ibérico (III): https://calle19septiembre.blogspot.com/2022/01/el-taiwan-iberico-iii.html\nEl primer vuelo: https://calle19septiembre.blogspot.com/2023/06/el-primer-vuelo.html\nMinisterio de la Guerra Sucia: https://calle19septiembre.blogspot.com/2024/08/ministerio-de-la-guerra-sucia.html"
  },
  {
   "Nombre": "Ignacio Dánvila",
